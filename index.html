@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Amortization Calculator</title>
+    <script src="amortizationCalculator.js" defer></script>
+</head>
+<body>
+    <h1>Amortization Calculator</h1>
+    <p>Mithunkarthick Parthiban</p>
+    <p>mparthiban@my.waketech.edu</p>
+    <p>Date: 03/24/2026</p>
+
+    <button id="calculateAmortization">Calculate Amortization</button>
+    <input type="number" id="loanAmount" placeholder="loan Amount">
+    <input type="number" id="interestRate" placeholder="Annual Interest">
+    <input type="number" id="loanTerm" placeholder="Term (Years)">
+
+    <table id=""scheduleTable">
+        <thead>
+            <tr>
+                <th>Monthly Payment</th>
+                <th>Total Loan cost</th>
+                <th>Total Interest Paid</th>
+                <th>Principal Loan Amount</th>
+                <th>Annual Interest Rate</th>
+                <th>Loan Term</th>
+            </tr>
+        </thead>
+        <tbody id="scheduleTable"></tbody>
+    </table>
+</body>
+</html>
